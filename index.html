@@ -4,8 +4,8 @@
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="color-scheme" content="light dark" />
-  <meta name="theme-color" content="#efe6d8" media="(prefers-color-scheme: light)" />
-  <meta name="theme-color" content="#1d130d" media="(prefers-color-scheme: dark)" />
+  <meta name="theme-color" content="#eef4fa" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#081627" media="(prefers-color-scheme: dark)" />
   <link rel="icon" href="data:," />
   <title>Shreyansh Sheth — Biomedical Engineering Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -14,22 +14,22 @@
   <style>
     :root {
       color-scheme: light dark;
-      --bg: #efe6d8;
-      --surface: #f9f3e8;
-      --surface-2: #e6d9c2;
-      --ink: #2f2016;
-      --muted: #64503f;
-      --faint: #7c6650;
-      --line: #cdb99d;
-      --accent: #64452e;
-      --accent-strong: #4a3226;
-      --accent-soft: #e9dcc2;
-      --signal: #7f5e24;
-      --brass: #c9a868;
-      --on-accent: #efe6d8;
-      --closing-accent: #c9a868;
-      --frame: #4a3226;
-      --shadow: 0 18px 48px rgba(74, 50, 38, .14);
+      --bg: #eef4fa;
+      --surface: #f8fbfe;
+      --surface-2: #dbe9f5;
+      --ink: #10243e;
+      --muted: #40566e;
+      --faint: #526b85;
+      --line: #aec9de;
+      --accent: #123a63;
+      --accent-strong: #0c2a4a;
+      --accent-soft: #d3ecf6;
+      --signal: #006e9c;
+      --cyan: #19b8d6;
+      --on-accent: #eaf7fc;
+      --closing-accent: #2fc7e8;
+      --frame: #0c2a4a;
+      --shadow: 0 18px 48px rgba(12, 42, 74, .14);
       --serif: "Newsreader", Georgia, serif;
       --sans: "Source Sans 3", "Segoe UI", sans-serif;
       --mono: "IBM Plex Mono", ui-monospace, monospace;
@@ -37,21 +37,21 @@
 
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #1d130d;
-        --surface: #281b12;
-        --surface-2: #352416;
-        --ink: #efe6d8;
-        --muted: #cdbba6;
-        --faint: #ab957b;
-        --line: #4e3a28;
-        --accent: #c9a868;
-        --accent-strong: #dfc08a;
-        --accent-soft: #3d2c1a;
-        --signal: #c9a868;
-        --brass: #c9a868;
-        --on-accent: #2f2016;
-        --closing-accent: #7f5e24;
-        --frame: #4a3226;
+        --bg: #081627;
+        --surface: #0d2138;
+        --surface-2: #15304e;
+        --ink: #e8f2fb;
+        --muted: #b3c9dd;
+        --faint: #8ba9c4;
+        --line: #24466a;
+        --accent: #2fc7e8;
+        --accent-strong: #7fdcf2;
+        --accent-soft: #123c57;
+        --signal: #2fc7e8;
+        --cyan: #2fc7e8;
+        --on-accent: #062238;
+        --closing-accent: #006e9c;
+        --frame: #123a63;
         --shadow: 0 20px 60px rgba(0, 0, 0, .38);
       }
     }
@@ -445,8 +445,8 @@
       background: var(--frame);
       border: 1px solid color-mix(in srgb, var(--frame) 72%, black);
       box-shadow:
-        0 15px 24px rgba(47, 32, 22, .24),
-        inset 0 0 0 3px color-mix(in srgb, var(--brass) 45%, transparent),
+        0 15px 24px rgba(12, 42, 74, .28),
+        inset 0 0 0 3px color-mix(in srgb, var(--cyan) 45%, transparent),
         inset 0 0 0 5px color-mix(in srgb, var(--frame) 76%, black);
     }
     .certificate-image-wrap {
@@ -455,7 +455,7 @@
       place-items: center;
       overflow: hidden;
       padding: 7px;
-      background: #f3ead9;
+      background: #e8f2fa;
       border: 1px solid color-mix(in srgb, var(--frame) 25%, var(--line));
     }
     .certificate-image {
@@ -464,17 +464,17 @@
       height: 100%;
       object-fit: contain;
       background: white;
-      box-shadow: 0 0 0 1px rgba(32, 27, 18, .12);
+      box-shadow: 0 0 0 1px rgba(16, 36, 62, .14);
     }
     .certificate-plaque {
       width: fit-content;
       max-width: calc(100% - 42px);
       margin-top: 17px;
       padding: 7px 14px 8px;
-      border: 1px solid #8a6d3b;
-      background: var(--brass);
-      color: #2f2016;
-      box-shadow: 0 3px 0 rgba(74, 50, 38, .22);
+      border: 1px solid #0e7fa3;
+      background: var(--cyan);
+      color: #06283f;
+      box-shadow: 0 3px 0 rgba(8, 22, 39, .3);
       font-family: var(--serif);
       font-size: .92rem;
       font-weight: 600;
